@@ -65,8 +65,7 @@ A command-line tool that creates new projects from YAML templates and runs the s
 | **Web** | Flask, Socket.IO, MySQL, Gunicorn |
 | **Tools** | Git, uv, [Neovim](https://github.com/E1480/nvim), [Godot](https://github.com/E1480/Godot4.3_Simple_FPS_Controller), Raspberry Pi |
 
-<!-- Add your email and LinkedIn below, then delete this line and the closing arrow
 ## Get in touch
 
-[Email](mailto:you@example.com) | [LinkedIn](https://www.linkedin.com/in/your-handle)
--->
+[Email](mailto:julius.jr.jovia@gmail.com) | [LinkedIn]([https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/julius-jr-jovia-1aa494369/))
+

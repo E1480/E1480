@@ -54,13 +54,24 @@ A command-line tool that creates new projects from YAML templates and runs the s
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [OnRentWear](https://github.com/E1480/Gr-12-Capstone-Project)
+
+A proof-of-concept clothing rental system with customer, seller and admin accounts. It was our Grade 12 group capstone, and I built the system and website.
+
+`PHP` `MariaDB` `Bulma`
+
+</td>
+</tr>
 </table>
 
 ## Toolbox
 
 | Area | What I’ve used |
 |---|---|
-| **Languages** | Python, Lua, GDScript, SQL, HTML, CSS |
+| **Languages** | Python, PHP, Lua, GDScript, SQL, HTML, CSS |
 | **Terminal and desktop** | Textual, Typer, Click, Rich, CustomTkinter |
 | **Web** | Flask, Socket.IO, MySQL, Gunicorn |
 | **Tools** | Git, uv, [Neovim](https://github.com/E1480/nvim), [Godot](https://github.com/E1480/Godot4.3_Simple_FPS_Controller), Raspberry Pi |

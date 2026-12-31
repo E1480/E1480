@@ -67,5 +67,5 @@ A command-line tool that creates new projects from YAML templates and runs the s
 
 ## Get in touch
 
-[Email](mailto:julius.jr.jovia@gmail.com) | [LinkedIn]([https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/julius-jr-jovia-1aa494369/))
+[Email](mailto:julius.jr.jovia@gmail.com) | [LinkedIn](https://www.linkedin.com/in/julius-jr-jovia-1aa494369/)
 
